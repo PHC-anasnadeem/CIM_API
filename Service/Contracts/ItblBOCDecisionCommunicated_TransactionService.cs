@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblBOCDecisionCommunicated_TransactionService : IDisposable
+{
+ IEnumerable<tblBOCDecisionCommunicated_Transaction> GettblBOCDecisionCommunicated_Transactions();
+IQueryable<tblBOCDecisionCommunicated_Transaction> GettblBOCDecisionCommunicated_Transactions(Expression<Func<tblBOCDecisionCommunicated_Transaction, bool>> where);
+tblBOCDecisionCommunicated_Transaction GettblBOCDecisionCommunicated_TransactionById(int id);
+void InserttblBOCDecisionCommunicated_Transaction(tblBOCDecisionCommunicated_Transaction objtblBOCDecisionCommunicated_Transaction);
+void InsertBulktblBOCDecisionCommunicated_Transaction(IEnumerable<tblBOCDecisionCommunicated_Transaction> objtblBOCDecisionCommunicated_Transaction);
+void UpdatetblBOCDecisionCommunicated_Transaction(tblBOCDecisionCommunicated_Transaction objtblBOCDecisionCommunicated_Transaction);
+void DeletetblBOCDecisionCommunicated_Transaction(tblBOCDecisionCommunicated_Transaction objtblBOCDecisionCommunicated_Transaction);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

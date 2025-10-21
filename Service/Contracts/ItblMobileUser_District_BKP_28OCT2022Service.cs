@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblMobileUser_District_BKP_28OCT2022Service : IDisposable
+{
+ IEnumerable<tblMobileUser_District_BKP_28OCT2022> GettblMobileUser_District_BKP_28OCT2022s();
+IQueryable<tblMobileUser_District_BKP_28OCT2022> GettblMobileUser_District_BKP_28OCT2022s(Expression<Func<tblMobileUser_District_BKP_28OCT2022, bool>> where);
+tblMobileUser_District_BKP_28OCT2022 GettblMobileUser_District_BKP_28OCT2022ById(int id);
+void InserttblMobileUser_District_BKP_28OCT2022(tblMobileUser_District_BKP_28OCT2022 objtblMobileUser_District_BKP_28OCT2022);
+void InsertBulktblMobileUser_District_BKP_28OCT2022(IEnumerable<tblMobileUser_District_BKP_28OCT2022> objtblMobileUser_District_BKP_28OCT2022);
+void UpdatetblMobileUser_District_BKP_28OCT2022(tblMobileUser_District_BKP_28OCT2022 objtblMobileUser_District_BKP_28OCT2022);
+void DeletetblMobileUser_District_BKP_28OCT2022(tblMobileUser_District_BKP_28OCT2022 objtblMobileUser_District_BKP_28OCT2022);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface Ivw_GetAggregatedPlan_TeamWiseCounts_14Jan2019Service : IDisposable
+{
+ IEnumerable<vw_GetAggregatedPlan_TeamWiseCounts_14Jan2019> Getvw_GetAggregatedPlan_TeamWiseCounts_14Jan2019s();
+IQueryable<vw_GetAggregatedPlan_TeamWiseCounts_14Jan2019> Getvw_GetAggregatedPlan_TeamWiseCounts_14Jan2019s(Expression<Func<vw_GetAggregatedPlan_TeamWiseCounts_14Jan2019, bool>> where);
+vw_GetAggregatedPlan_TeamWiseCounts_14Jan2019 Getvw_GetAggregatedPlan_TeamWiseCounts_14Jan2019ById(int id);
+void Insertvw_GetAggregatedPlan_TeamWiseCounts_14Jan2019(vw_GetAggregatedPlan_TeamWiseCounts_14Jan2019 objvw_GetAggregatedPlan_TeamWiseCounts_14Jan2019);
+void InsertBulkvw_GetAggregatedPlan_TeamWiseCounts_14Jan2019(IEnumerable<vw_GetAggregatedPlan_TeamWiseCounts_14Jan2019> objvw_GetAggregatedPlan_TeamWiseCounts_14Jan2019);
+void Updatevw_GetAggregatedPlan_TeamWiseCounts_14Jan2019(vw_GetAggregatedPlan_TeamWiseCounts_14Jan2019 objvw_GetAggregatedPlan_TeamWiseCounts_14Jan2019);
+void Deletevw_GetAggregatedPlan_TeamWiseCounts_14Jan2019(vw_GetAggregatedPlan_TeamWiseCounts_14Jan2019 objvw_GetAggregatedPlan_TeamWiseCounts_14Jan2019);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

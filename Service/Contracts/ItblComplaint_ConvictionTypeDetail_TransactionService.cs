@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblComplaint_ConvictionTypeDetail_TransactionService : IDisposable
+{
+ IEnumerable<tblComplaint_ConvictionTypeDetail_Transaction> GettblComplaint_ConvictionTypeDetail_Transactions();
+IQueryable<tblComplaint_ConvictionTypeDetail_Transaction> GettblComplaint_ConvictionTypeDetail_Transactions(Expression<Func<tblComplaint_ConvictionTypeDetail_Transaction, bool>> where);
+tblComplaint_ConvictionTypeDetail_Transaction GettblComplaint_ConvictionTypeDetail_TransactionById(int id);
+void InserttblComplaint_ConvictionTypeDetail_Transaction(tblComplaint_ConvictionTypeDetail_Transaction objtblComplaint_ConvictionTypeDetail_Transaction);
+void InsertBulktblComplaint_ConvictionTypeDetail_Transaction(IEnumerable<tblComplaint_ConvictionTypeDetail_Transaction> objtblComplaint_ConvictionTypeDetail_Transaction);
+void UpdatetblComplaint_ConvictionTypeDetail_Transaction(tblComplaint_ConvictionTypeDetail_Transaction objtblComplaint_ConvictionTypeDetail_Transaction);
+void DeletetblComplaint_ConvictionTypeDetail_Transaction(tblComplaint_ConvictionTypeDetail_Transaction objtblComplaint_ConvictionTypeDetail_Transaction);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

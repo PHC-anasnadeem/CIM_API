@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblQuackDeSealedRequest_Web_TransactionService : IDisposable
+{
+ IEnumerable<tblQuackDeSealedRequest_Web_Transaction> GettblQuackDeSealedRequest_Web_Transactions();
+IQueryable<tblQuackDeSealedRequest_Web_Transaction> GettblQuackDeSealedRequest_Web_Transactions(Expression<Func<tblQuackDeSealedRequest_Web_Transaction, bool>> where);
+tblQuackDeSealedRequest_Web_Transaction GettblQuackDeSealedRequest_Web_TransactionById(int id);
+void InserttblQuackDeSealedRequest_Web_Transaction(tblQuackDeSealedRequest_Web_Transaction objtblQuackDeSealedRequest_Web_Transaction);
+void InsertBulktblQuackDeSealedRequest_Web_Transaction(IEnumerable<tblQuackDeSealedRequest_Web_Transaction> objtblQuackDeSealedRequest_Web_Transaction);
+void UpdatetblQuackDeSealedRequest_Web_Transaction(tblQuackDeSealedRequest_Web_Transaction objtblQuackDeSealedRequest_Web_Transaction);
+void DeletetblQuackDeSealedRequest_Web_Transaction(tblQuackDeSealedRequest_Web_Transaction objtblQuackDeSealedRequest_Web_Transaction);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

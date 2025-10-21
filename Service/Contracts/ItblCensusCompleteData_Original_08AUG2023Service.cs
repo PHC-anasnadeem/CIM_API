@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblCensusCompleteData_Original_08AUG2023Service : IDisposable
+{
+ IEnumerable<tblCensusCompleteData_Original_08AUG2023> GettblCensusCompleteData_Original_08AUG2023s();
+IQueryable<tblCensusCompleteData_Original_08AUG2023> GettblCensusCompleteData_Original_08AUG2023s(Expression<Func<tblCensusCompleteData_Original_08AUG2023, bool>> where);
+tblCensusCompleteData_Original_08AUG2023 GettblCensusCompleteData_Original_08AUG2023ById(int id);
+void InserttblCensusCompleteData_Original_08AUG2023(tblCensusCompleteData_Original_08AUG2023 objtblCensusCompleteData_Original_08AUG2023);
+void InsertBulktblCensusCompleteData_Original_08AUG2023(IEnumerable<tblCensusCompleteData_Original_08AUG2023> objtblCensusCompleteData_Original_08AUG2023);
+void UpdatetblCensusCompleteData_Original_08AUG2023(tblCensusCompleteData_Original_08AUG2023 objtblCensusCompleteData_Original_08AUG2023);
+void DeletetblCensusCompleteData_Original_08AUG2023(tblCensusCompleteData_Original_08AUG2023 objtblCensusCompleteData_Original_08AUG2023);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

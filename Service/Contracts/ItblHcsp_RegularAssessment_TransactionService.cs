@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblHcsp_RegularAssessment_TransactionService : IDisposable
+{
+ IEnumerable<tblHcsp_RegularAssessment_Transaction> GettblHcsp_RegularAssessment_Transactions();
+IQueryable<tblHcsp_RegularAssessment_Transaction> GettblHcsp_RegularAssessment_Transactions(Expression<Func<tblHcsp_RegularAssessment_Transaction, bool>> where);
+tblHcsp_RegularAssessment_Transaction GettblHcsp_RegularAssessment_TransactionById(int id);
+void InserttblHcsp_RegularAssessment_Transaction(tblHcsp_RegularAssessment_Transaction objtblHcsp_RegularAssessment_Transaction);
+void InsertBulktblHcsp_RegularAssessment_Transaction(IEnumerable<tblHcsp_RegularAssessment_Transaction> objtblHcsp_RegularAssessment_Transaction);
+void UpdatetblHcsp_RegularAssessment_Transaction(tblHcsp_RegularAssessment_Transaction objtblHcsp_RegularAssessment_Transaction);
+void DeletetblHcsp_RegularAssessment_Transaction(tblHcsp_RegularAssessment_Transaction objtblHcsp_RegularAssessment_Transaction);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

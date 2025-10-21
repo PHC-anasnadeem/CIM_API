@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblDistrictWise_CategoryWiseTrainingReportService : IDisposable
+{
+ IEnumerable<tblDistrictWise_CategoryWiseTrainingReport> GettblDistrictWise_CategoryWiseTrainingReports();
+IQueryable<tblDistrictWise_CategoryWiseTrainingReport> GettblDistrictWise_CategoryWiseTrainingReports(Expression<Func<tblDistrictWise_CategoryWiseTrainingReport, bool>> where);
+tblDistrictWise_CategoryWiseTrainingReport GettblDistrictWise_CategoryWiseTrainingReportById(int id);
+void InserttblDistrictWise_CategoryWiseTrainingReport(tblDistrictWise_CategoryWiseTrainingReport objtblDistrictWise_CategoryWiseTrainingReport);
+void InsertBulktblDistrictWise_CategoryWiseTrainingReport(IEnumerable<tblDistrictWise_CategoryWiseTrainingReport> objtblDistrictWise_CategoryWiseTrainingReport);
+void UpdatetblDistrictWise_CategoryWiseTrainingReport(tblDistrictWise_CategoryWiseTrainingReport objtblDistrictWise_CategoryWiseTrainingReport);
+void DeletetblDistrictWise_CategoryWiseTrainingReport(tblDistrictWise_CategoryWiseTrainingReport objtblDistrictWise_CategoryWiseTrainingReport);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

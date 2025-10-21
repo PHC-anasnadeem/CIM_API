@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblPhcRegistration_Machinery_TransactionService : IDisposable
+{
+ IEnumerable<tblPhcRegistration_Machinery_Transaction> GettblPhcRegistration_Machinery_Transactions();
+IQueryable<tblPhcRegistration_Machinery_Transaction> GettblPhcRegistration_Machinery_Transactions(Expression<Func<tblPhcRegistration_Machinery_Transaction, bool>> where);
+tblPhcRegistration_Machinery_Transaction GettblPhcRegistration_Machinery_TransactionById(int id);
+void InserttblPhcRegistration_Machinery_Transaction(tblPhcRegistration_Machinery_Transaction objtblPhcRegistration_Machinery_Transaction);
+void InsertBulktblPhcRegistration_Machinery_Transaction(IEnumerable<tblPhcRegistration_Machinery_Transaction> objtblPhcRegistration_Machinery_Transaction);
+void UpdatetblPhcRegistration_Machinery_Transaction(tblPhcRegistration_Machinery_Transaction objtblPhcRegistration_Machinery_Transaction);
+void DeletetblPhcRegistration_Machinery_Transaction(tblPhcRegistration_Machinery_Transaction objtblPhcRegistration_Machinery_Transaction);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

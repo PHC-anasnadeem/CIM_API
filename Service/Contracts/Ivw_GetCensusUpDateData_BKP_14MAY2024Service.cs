@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface Ivw_GetCensusUpDateData_BKP_14MAY2024Service : IDisposable
+{
+ IEnumerable<vw_GetCensusUpDateData_BKP_14MAY2024> Getvw_GetCensusUpDateData_BKP_14MAY2024s();
+IQueryable<vw_GetCensusUpDateData_BKP_14MAY2024> Getvw_GetCensusUpDateData_BKP_14MAY2024s(Expression<Func<vw_GetCensusUpDateData_BKP_14MAY2024, bool>> where);
+vw_GetCensusUpDateData_BKP_14MAY2024 Getvw_GetCensusUpDateData_BKP_14MAY2024ById(int id);
+void Insertvw_GetCensusUpDateData_BKP_14MAY2024(vw_GetCensusUpDateData_BKP_14MAY2024 objvw_GetCensusUpDateData_BKP_14MAY2024);
+void InsertBulkvw_GetCensusUpDateData_BKP_14MAY2024(IEnumerable<vw_GetCensusUpDateData_BKP_14MAY2024> objvw_GetCensusUpDateData_BKP_14MAY2024);
+void Updatevw_GetCensusUpDateData_BKP_14MAY2024(vw_GetCensusUpDateData_BKP_14MAY2024 objvw_GetCensusUpDateData_BKP_14MAY2024);
+void Deletevw_GetCensusUpDateData_BKP_14MAY2024(vw_GetCensusUpDateData_BKP_14MAY2024 objvw_GetCensusUpDateData_BKP_14MAY2024);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

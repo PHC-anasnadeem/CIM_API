@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface Ivw_GetMobileLatestHCEBasicInfo_LocationService : IDisposable
+{
+ IEnumerable<vw_GetMobileLatestHCEBasicInfo_Location> Getvw_GetMobileLatestHCEBasicInfo_Locations();
+IQueryable<vw_GetMobileLatestHCEBasicInfo_Location> Getvw_GetMobileLatestHCEBasicInfo_Locations(Expression<Func<vw_GetMobileLatestHCEBasicInfo_Location, bool>> where);
+vw_GetMobileLatestHCEBasicInfo_Location Getvw_GetMobileLatestHCEBasicInfo_LocationById(int id);
+void Insertvw_GetMobileLatestHCEBasicInfo_Location(vw_GetMobileLatestHCEBasicInfo_Location objvw_GetMobileLatestHCEBasicInfo_Location);
+void InsertBulkvw_GetMobileLatestHCEBasicInfo_Location(IEnumerable<vw_GetMobileLatestHCEBasicInfo_Location> objvw_GetMobileLatestHCEBasicInfo_Location);
+void Updatevw_GetMobileLatestHCEBasicInfo_Location(vw_GetMobileLatestHCEBasicInfo_Location objvw_GetMobileLatestHCEBasicInfo_Location);
+void Deletevw_GetMobileLatestHCEBasicInfo_Location(vw_GetMobileLatestHCEBasicInfo_Location objvw_GetMobileLatestHCEBasicInfo_Location);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

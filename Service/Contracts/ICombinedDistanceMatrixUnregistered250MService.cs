@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ICombinedDistanceMatrixUnregistered250MService : IDisposable
+{
+ IEnumerable<CombinedDistanceMatrixUnregistered250M> GetCombinedDistanceMatrixUnregistered250Ms();
+IQueryable<CombinedDistanceMatrixUnregistered250M> GetCombinedDistanceMatrixUnregistered250Ms(Expression<Func<CombinedDistanceMatrixUnregistered250M, bool>> where);
+CombinedDistanceMatrixUnregistered250M GetCombinedDistanceMatrixUnregistered250MById(int id);
+void InsertCombinedDistanceMatrixUnregistered250M(CombinedDistanceMatrixUnregistered250M objCombinedDistanceMatrixUnregistered250M);
+void InsertBulkCombinedDistanceMatrixUnregistered250M(IEnumerable<CombinedDistanceMatrixUnregistered250M> objCombinedDistanceMatrixUnregistered250M);
+void UpdateCombinedDistanceMatrixUnregistered250M(CombinedDistanceMatrixUnregistered250M objCombinedDistanceMatrixUnregistered250M);
+void DeleteCombinedDistanceMatrixUnregistered250M(CombinedDistanceMatrixUnregistered250M objCombinedDistanceMatrixUnregistered250M);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

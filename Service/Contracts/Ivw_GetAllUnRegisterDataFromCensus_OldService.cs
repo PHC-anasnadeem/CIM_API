@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface Ivw_GetAllUnRegisterDataFromCensus_OldService : IDisposable
+{
+ IEnumerable<vw_GetAllUnRegisterDataFromCensus_Old> Getvw_GetAllUnRegisterDataFromCensus_Olds();
+IQueryable<vw_GetAllUnRegisterDataFromCensus_Old> Getvw_GetAllUnRegisterDataFromCensus_Olds(Expression<Func<vw_GetAllUnRegisterDataFromCensus_Old, bool>> where);
+vw_GetAllUnRegisterDataFromCensus_Old Getvw_GetAllUnRegisterDataFromCensus_OldById(int id);
+void Insertvw_GetAllUnRegisterDataFromCensus_Old(vw_GetAllUnRegisterDataFromCensus_Old objvw_GetAllUnRegisterDataFromCensus_Old);
+void InsertBulkvw_GetAllUnRegisterDataFromCensus_Old(IEnumerable<vw_GetAllUnRegisterDataFromCensus_Old> objvw_GetAllUnRegisterDataFromCensus_Old);
+void Updatevw_GetAllUnRegisterDataFromCensus_Old(vw_GetAllUnRegisterDataFromCensus_Old objvw_GetAllUnRegisterDataFromCensus_Old);
+void Deletevw_GetAllUnRegisterDataFromCensus_Old(vw_GetAllUnRegisterDataFromCensus_Old objvw_GetAllUnRegisterDataFromCensus_Old);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

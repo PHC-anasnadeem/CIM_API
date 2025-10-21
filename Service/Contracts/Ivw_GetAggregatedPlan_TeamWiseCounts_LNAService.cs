@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface Ivw_GetAggregatedPlan_TeamWiseCounts_LNAService : IDisposable
+{
+ IEnumerable<vw_GetAggregatedPlan_TeamWiseCounts_LNA> Getvw_GetAggregatedPlan_TeamWiseCounts_LNAs();
+IQueryable<vw_GetAggregatedPlan_TeamWiseCounts_LNA> Getvw_GetAggregatedPlan_TeamWiseCounts_LNAs(Expression<Func<vw_GetAggregatedPlan_TeamWiseCounts_LNA, bool>> where);
+vw_GetAggregatedPlan_TeamWiseCounts_LNA Getvw_GetAggregatedPlan_TeamWiseCounts_LNAById(int id);
+void Insertvw_GetAggregatedPlan_TeamWiseCounts_LNA(vw_GetAggregatedPlan_TeamWiseCounts_LNA objvw_GetAggregatedPlan_TeamWiseCounts_LNA);
+void InsertBulkvw_GetAggregatedPlan_TeamWiseCounts_LNA(IEnumerable<vw_GetAggregatedPlan_TeamWiseCounts_LNA> objvw_GetAggregatedPlan_TeamWiseCounts_LNA);
+void Updatevw_GetAggregatedPlan_TeamWiseCounts_LNA(vw_GetAggregatedPlan_TeamWiseCounts_LNA objvw_GetAggregatedPlan_TeamWiseCounts_LNA);
+void Deletevw_GetAggregatedPlan_TeamWiseCounts_LNA(vw_GetAggregatedPlan_TeamWiseCounts_LNA objvw_GetAggregatedPlan_TeamWiseCounts_LNA);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

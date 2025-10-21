@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblMobileDataProvidedSource_BKP_17FEB2022Service : IDisposable
+{
+ IEnumerable<tblMobileDataProvidedSource_BKP_17FEB2022> GettblMobileDataProvidedSource_BKP_17FEB2022s();
+IQueryable<tblMobileDataProvidedSource_BKP_17FEB2022> GettblMobileDataProvidedSource_BKP_17FEB2022s(Expression<Func<tblMobileDataProvidedSource_BKP_17FEB2022, bool>> where);
+tblMobileDataProvidedSource_BKP_17FEB2022 GettblMobileDataProvidedSource_BKP_17FEB2022ById(int id);
+void InserttblMobileDataProvidedSource_BKP_17FEB2022(tblMobileDataProvidedSource_BKP_17FEB2022 objtblMobileDataProvidedSource_BKP_17FEB2022);
+void InsertBulktblMobileDataProvidedSource_BKP_17FEB2022(IEnumerable<tblMobileDataProvidedSource_BKP_17FEB2022> objtblMobileDataProvidedSource_BKP_17FEB2022);
+void UpdatetblMobileDataProvidedSource_BKP_17FEB2022(tblMobileDataProvidedSource_BKP_17FEB2022 objtblMobileDataProvidedSource_BKP_17FEB2022);
+void DeletetblMobileDataProvidedSource_BKP_17FEB2022(tblMobileDataProvidedSource_BKP_17FEB2022 objtblMobileDataProvidedSource_BKP_17FEB2022);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

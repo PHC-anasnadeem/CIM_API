@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblLitigation_Counsel_Detail_TransactionService : IDisposable
+{
+ IEnumerable<tblLitigation_Counsel_Detail_Transaction> GettblLitigation_Counsel_Detail_Transactions();
+IQueryable<tblLitigation_Counsel_Detail_Transaction> GettblLitigation_Counsel_Detail_Transactions(Expression<Func<tblLitigation_Counsel_Detail_Transaction, bool>> where);
+tblLitigation_Counsel_Detail_Transaction GettblLitigation_Counsel_Detail_TransactionById(int id);
+void InserttblLitigation_Counsel_Detail_Transaction(tblLitigation_Counsel_Detail_Transaction objtblLitigation_Counsel_Detail_Transaction);
+void InsertBulktblLitigation_Counsel_Detail_Transaction(IEnumerable<tblLitigation_Counsel_Detail_Transaction> objtblLitigation_Counsel_Detail_Transaction);
+void UpdatetblLitigation_Counsel_Detail_Transaction(tblLitigation_Counsel_Detail_Transaction objtblLitigation_Counsel_Detail_Transaction);
+void DeletetblLitigation_Counsel_Detail_Transaction(tblLitigation_Counsel_Detail_Transaction objtblLitigation_Counsel_Detail_Transaction);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

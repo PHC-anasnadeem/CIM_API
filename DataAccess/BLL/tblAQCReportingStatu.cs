@@ -1,0 +1,27 @@
+﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+using Microsoft.EntityFrameworkCore;
+
+namespace DataAccess.BLL;
+
+public partial class tblAQCReportingStatu
+{
+    [Key]
+    public int ReportingStatus_PKID { get; set; }
+
+    public string ReportingStatusDesc { get; set; } = null!;
+
+    public bool isActive { get; set; }
+
+    public int? InsertedBy { get; set; }
+
+    [Column(TypeName = "datetime")]
+    public DateTime? InsertedDate { get; set; }
+
+    public int? UpdatedBy { get; set; }
+
+    [Column(TypeName = "datetime")]
+    public DateTime? UpdatedDate { get; set; }
+}

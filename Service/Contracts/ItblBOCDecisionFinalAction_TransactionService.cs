@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblBOCDecisionFinalAction_TransactionService : IDisposable
+{
+ IEnumerable<tblBOCDecisionFinalAction_Transaction> GettblBOCDecisionFinalAction_Transactions();
+IQueryable<tblBOCDecisionFinalAction_Transaction> GettblBOCDecisionFinalAction_Transactions(Expression<Func<tblBOCDecisionFinalAction_Transaction, bool>> where);
+tblBOCDecisionFinalAction_Transaction GettblBOCDecisionFinalAction_TransactionById(int id);
+void InserttblBOCDecisionFinalAction_Transaction(tblBOCDecisionFinalAction_Transaction objtblBOCDecisionFinalAction_Transaction);
+void InsertBulktblBOCDecisionFinalAction_Transaction(IEnumerable<tblBOCDecisionFinalAction_Transaction> objtblBOCDecisionFinalAction_Transaction);
+void UpdatetblBOCDecisionFinalAction_Transaction(tblBOCDecisionFinalAction_Transaction objtblBOCDecisionFinalAction_Transaction);
+void DeletetblBOCDecisionFinalAction_Transaction(tblBOCDecisionFinalAction_Transaction objtblBOCDecisionFinalAction_Transaction);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface Ivw_GetAllQuackSealedRegister_OtherCaseService : IDisposable
+{
+ IEnumerable<vw_GetAllQuackSealedRegister_OtherCase> Getvw_GetAllQuackSealedRegister_OtherCases();
+IQueryable<vw_GetAllQuackSealedRegister_OtherCase> Getvw_GetAllQuackSealedRegister_OtherCases(Expression<Func<vw_GetAllQuackSealedRegister_OtherCase, bool>> where);
+vw_GetAllQuackSealedRegister_OtherCase Getvw_GetAllQuackSealedRegister_OtherCaseById(int id);
+void Insertvw_GetAllQuackSealedRegister_OtherCase(vw_GetAllQuackSealedRegister_OtherCase objvw_GetAllQuackSealedRegister_OtherCase);
+void InsertBulkvw_GetAllQuackSealedRegister_OtherCase(IEnumerable<vw_GetAllQuackSealedRegister_OtherCase> objvw_GetAllQuackSealedRegister_OtherCase);
+void Updatevw_GetAllQuackSealedRegister_OtherCase(vw_GetAllQuackSealedRegister_OtherCase objvw_GetAllQuackSealedRegister_OtherCase);
+void Deletevw_GetAllQuackSealedRegister_OtherCase(vw_GetAllQuackSealedRegister_OtherCase objvw_GetAllQuackSealedRegister_OtherCase);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface Ivw_GetAllHCEUpdateLocationByInspectionService : IDisposable
+{
+ IEnumerable<vw_GetAllHCEUpdateLocationByInspection> Getvw_GetAllHCEUpdateLocationByInspections();
+IQueryable<vw_GetAllHCEUpdateLocationByInspection> Getvw_GetAllHCEUpdateLocationByInspections(Expression<Func<vw_GetAllHCEUpdateLocationByInspection, bool>> where);
+vw_GetAllHCEUpdateLocationByInspection Getvw_GetAllHCEUpdateLocationByInspectionById(int id);
+void Insertvw_GetAllHCEUpdateLocationByInspection(vw_GetAllHCEUpdateLocationByInspection objvw_GetAllHCEUpdateLocationByInspection);
+void InsertBulkvw_GetAllHCEUpdateLocationByInspection(IEnumerable<vw_GetAllHCEUpdateLocationByInspection> objvw_GetAllHCEUpdateLocationByInspection);
+void Updatevw_GetAllHCEUpdateLocationByInspection(vw_GetAllHCEUpdateLocationByInspection objvw_GetAllHCEUpdateLocationByInspection);
+void Deletevw_GetAllHCEUpdateLocationByInspection(vw_GetAllHCEUpdateLocationByInspection objvw_GetAllHCEUpdateLocationByInspection);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface Itbl_UnRegHCEFromCensusSendThroughMobileService : IDisposable
+{
+ IEnumerable<tbl_UnRegHCEFromCensusSendThroughMobile> Gettbl_UnRegHCEFromCensusSendThroughMobiles();
+IQueryable<tbl_UnRegHCEFromCensusSendThroughMobile> Gettbl_UnRegHCEFromCensusSendThroughMobiles(Expression<Func<tbl_UnRegHCEFromCensusSendThroughMobile, bool>> where);
+tbl_UnRegHCEFromCensusSendThroughMobile Gettbl_UnRegHCEFromCensusSendThroughMobileById(int id);
+void Inserttbl_UnRegHCEFromCensusSendThroughMobile(tbl_UnRegHCEFromCensusSendThroughMobile objtbl_UnRegHCEFromCensusSendThroughMobile);
+void InsertBulktbl_UnRegHCEFromCensusSendThroughMobile(IEnumerable<tbl_UnRegHCEFromCensusSendThroughMobile> objtbl_UnRegHCEFromCensusSendThroughMobile);
+void Updatetbl_UnRegHCEFromCensusSendThroughMobile(tbl_UnRegHCEFromCensusSendThroughMobile objtbl_UnRegHCEFromCensusSendThroughMobile);
+void Deletetbl_UnRegHCEFromCensusSendThroughMobile(tbl_UnRegHCEFromCensusSendThroughMobile objtbl_UnRegHCEFromCensusSendThroughMobile);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

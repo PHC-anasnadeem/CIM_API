@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblComplaint_Nature_of_Harm_Done_Detail_TransactionService : IDisposable
+{
+ IEnumerable<tblComplaint_Nature_of_Harm_Done_Detail_Transaction> GettblComplaint_Nature_of_Harm_Done_Detail_Transactions();
+IQueryable<tblComplaint_Nature_of_Harm_Done_Detail_Transaction> GettblComplaint_Nature_of_Harm_Done_Detail_Transactions(Expression<Func<tblComplaint_Nature_of_Harm_Done_Detail_Transaction, bool>> where);
+tblComplaint_Nature_of_Harm_Done_Detail_Transaction GettblComplaint_Nature_of_Harm_Done_Detail_TransactionById(int id);
+void InserttblComplaint_Nature_of_Harm_Done_Detail_Transaction(tblComplaint_Nature_of_Harm_Done_Detail_Transaction objtblComplaint_Nature_of_Harm_Done_Detail_Transaction);
+void InsertBulktblComplaint_Nature_of_Harm_Done_Detail_Transaction(IEnumerable<tblComplaint_Nature_of_Harm_Done_Detail_Transaction> objtblComplaint_Nature_of_Harm_Done_Detail_Transaction);
+void UpdatetblComplaint_Nature_of_Harm_Done_Detail_Transaction(tblComplaint_Nature_of_Harm_Done_Detail_Transaction objtblComplaint_Nature_of_Harm_Done_Detail_Transaction);
+void DeletetblComplaint_Nature_of_Harm_Done_Detail_Transaction(tblComplaint_Nature_of_Harm_Done_Detail_Transaction objtblComplaint_Nature_of_Harm_Done_Detail_Transaction);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblRegistration_ServicesProvided_TransanctionService : IDisposable
+{
+ IEnumerable<tblRegistration_ServicesProvided_Transanction> GettblRegistration_ServicesProvided_Transanctions();
+IQueryable<tblRegistration_ServicesProvided_Transanction> GettblRegistration_ServicesProvided_Transanctions(Expression<Func<tblRegistration_ServicesProvided_Transanction, bool>> where);
+tblRegistration_ServicesProvided_Transanction GettblRegistration_ServicesProvided_TransanctionById(int id);
+void InserttblRegistration_ServicesProvided_Transanction(tblRegistration_ServicesProvided_Transanction objtblRegistration_ServicesProvided_Transanction);
+void InsertBulktblRegistration_ServicesProvided_Transanction(IEnumerable<tblRegistration_ServicesProvided_Transanction> objtblRegistration_ServicesProvided_Transanction);
+void UpdatetblRegistration_ServicesProvided_Transanction(tblRegistration_ServicesProvided_Transanction objtblRegistration_ServicesProvided_Transanction);
+void DeletetblRegistration_ServicesProvided_Transanction(tblRegistration_ServicesProvided_Transanction objtblRegistration_ServicesProvided_Transanction);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

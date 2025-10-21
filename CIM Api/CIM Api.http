@@ -1,0 +1,6 @@
+@CIM_Api_HostAddress = http://localhost:5058
+
+GET {{CIM_Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

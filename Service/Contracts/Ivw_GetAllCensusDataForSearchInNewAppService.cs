@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface Ivw_GetAllCensusDataForSearchInNewAppService : IDisposable
+{
+ IEnumerable<vw_GetAllCensusDataForSearchInNewApp> Getvw_GetAllCensusDataForSearchInNewApps();
+IQueryable<vw_GetAllCensusDataForSearchInNewApp> Getvw_GetAllCensusDataForSearchInNewApps(Expression<Func<vw_GetAllCensusDataForSearchInNewApp, bool>> where);
+vw_GetAllCensusDataForSearchInNewApp Getvw_GetAllCensusDataForSearchInNewAppById(int id);
+void Insertvw_GetAllCensusDataForSearchInNewApp(vw_GetAllCensusDataForSearchInNewApp objvw_GetAllCensusDataForSearchInNewApp);
+void InsertBulkvw_GetAllCensusDataForSearchInNewApp(IEnumerable<vw_GetAllCensusDataForSearchInNewApp> objvw_GetAllCensusDataForSearchInNewApp);
+void Updatevw_GetAllCensusDataForSearchInNewApp(vw_GetAllCensusDataForSearchInNewApp objvw_GetAllCensusDataForSearchInNewApp);
+void Deletevw_GetAllCensusDataForSearchInNewApp(vw_GetAllCensusDataForSearchInNewApp objvw_GetAllCensusDataForSearchInNewApp);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

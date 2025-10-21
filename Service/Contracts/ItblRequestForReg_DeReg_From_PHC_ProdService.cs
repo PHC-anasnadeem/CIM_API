@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblRequestForReg_DeReg_From_PHC_ProdService : IDisposable
+{
+ IEnumerable<tblRequestForReg_DeReg_From_PHC_Prod> GettblRequestForReg_DeReg_From_PHC_Prods();
+IQueryable<tblRequestForReg_DeReg_From_PHC_Prod> GettblRequestForReg_DeReg_From_PHC_Prods(Expression<Func<tblRequestForReg_DeReg_From_PHC_Prod, bool>> where);
+tblRequestForReg_DeReg_From_PHC_Prod GettblRequestForReg_DeReg_From_PHC_ProdById(int id);
+void InserttblRequestForReg_DeReg_From_PHC_Prod(tblRequestForReg_DeReg_From_PHC_Prod objtblRequestForReg_DeReg_From_PHC_Prod);
+void InsertBulktblRequestForReg_DeReg_From_PHC_Prod(IEnumerable<tblRequestForReg_DeReg_From_PHC_Prod> objtblRequestForReg_DeReg_From_PHC_Prod);
+void UpdatetblRequestForReg_DeReg_From_PHC_Prod(tblRequestForReg_DeReg_From_PHC_Prod objtblRequestForReg_DeReg_From_PHC_Prod);
+void DeletetblRequestForReg_DeReg_From_PHC_Prod(tblRequestForReg_DeReg_From_PHC_Prod objtblRequestForReg_DeReg_From_PHC_Prod);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

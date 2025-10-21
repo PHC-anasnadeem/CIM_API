@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblCounselWise_OtherCaseLitigationReportService : IDisposable
+{
+ IEnumerable<tblCounselWise_OtherCaseLitigationReport> GettblCounselWise_OtherCaseLitigationReports();
+IQueryable<tblCounselWise_OtherCaseLitigationReport> GettblCounselWise_OtherCaseLitigationReports(Expression<Func<tblCounselWise_OtherCaseLitigationReport, bool>> where);
+tblCounselWise_OtherCaseLitigationReport GettblCounselWise_OtherCaseLitigationReportById(int id);
+void InserttblCounselWise_OtherCaseLitigationReport(tblCounselWise_OtherCaseLitigationReport objtblCounselWise_OtherCaseLitigationReport);
+void InsertBulktblCounselWise_OtherCaseLitigationReport(IEnumerable<tblCounselWise_OtherCaseLitigationReport> objtblCounselWise_OtherCaseLitigationReport);
+void UpdatetblCounselWise_OtherCaseLitigationReport(tblCounselWise_OtherCaseLitigationReport objtblCounselWise_OtherCaseLitigationReport);
+void DeletetblCounselWise_OtherCaseLitigationReport(tblCounselWise_OtherCaseLitigationReport objtblCounselWise_OtherCaseLitigationReport);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

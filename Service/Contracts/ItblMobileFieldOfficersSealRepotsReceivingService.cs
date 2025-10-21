@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblMobileFieldOfficersSealRepotsReceivingService : IDisposable
+{
+ IEnumerable<tblMobileFieldOfficersSealRepotsReceiving> GettblMobileFieldOfficersSealRepotsReceivings();
+IQueryable<tblMobileFieldOfficersSealRepotsReceiving> GettblMobileFieldOfficersSealRepotsReceivings(Expression<Func<tblMobileFieldOfficersSealRepotsReceiving, bool>> where);
+tblMobileFieldOfficersSealRepotsReceiving GettblMobileFieldOfficersSealRepotsReceivingById(int id);
+void InserttblMobileFieldOfficersSealRepotsReceiving(tblMobileFieldOfficersSealRepotsReceiving objtblMobileFieldOfficersSealRepotsReceiving);
+void InsertBulktblMobileFieldOfficersSealRepotsReceiving(IEnumerable<tblMobileFieldOfficersSealRepotsReceiving> objtblMobileFieldOfficersSealRepotsReceiving);
+void UpdatetblMobileFieldOfficersSealRepotsReceiving(tblMobileFieldOfficersSealRepotsReceiving objtblMobileFieldOfficersSealRepotsReceiving);
+void DeletetblMobileFieldOfficersSealRepotsReceiving(tblMobileFieldOfficersSealRepotsReceiving objtblMobileFieldOfficersSealRepotsReceiving);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblMobileHCEImagesUpload_BKP_22Dec2021Service : IDisposable
+{
+ IEnumerable<tblMobileHCEImagesUpload_BKP_22Dec2021> GettblMobileHCEImagesUpload_BKP_22Dec2021s();
+IQueryable<tblMobileHCEImagesUpload_BKP_22Dec2021> GettblMobileHCEImagesUpload_BKP_22Dec2021s(Expression<Func<tblMobileHCEImagesUpload_BKP_22Dec2021, bool>> where);
+tblMobileHCEImagesUpload_BKP_22Dec2021 GettblMobileHCEImagesUpload_BKP_22Dec2021ById(int id);
+void InserttblMobileHCEImagesUpload_BKP_22Dec2021(tblMobileHCEImagesUpload_BKP_22Dec2021 objtblMobileHCEImagesUpload_BKP_22Dec2021);
+void InsertBulktblMobileHCEImagesUpload_BKP_22Dec2021(IEnumerable<tblMobileHCEImagesUpload_BKP_22Dec2021> objtblMobileHCEImagesUpload_BKP_22Dec2021);
+void UpdatetblMobileHCEImagesUpload_BKP_22Dec2021(tblMobileHCEImagesUpload_BKP_22Dec2021 objtblMobileHCEImagesUpload_BKP_22Dec2021);
+void DeletetblMobileHCEImagesUpload_BKP_22Dec2021(tblMobileHCEImagesUpload_BKP_22Dec2021 objtblMobileHCEImagesUpload_BKP_22Dec2021);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

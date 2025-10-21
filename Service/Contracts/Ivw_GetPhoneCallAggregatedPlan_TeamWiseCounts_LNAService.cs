@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface Ivw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNAService : IDisposable
+{
+ IEnumerable<vw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA> Getvw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNAs();
+IQueryable<vw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA> Getvw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNAs(Expression<Func<vw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA, bool>> where);
+vw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA Getvw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNAById(int id);
+void Insertvw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA(vw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA objvw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA);
+void InsertBulkvw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA(IEnumerable<vw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA> objvw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA);
+void Updatevw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA(vw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA objvw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA);
+void Deletevw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA(vw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA objvw_GetPhoneCallAggregatedPlan_TeamWiseCounts_LNA);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

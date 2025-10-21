@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface Ivw_GetPHC_CensusCombineData_25jan2018Service : IDisposable
+{
+ IEnumerable<vw_GetPHC_CensusCombineData_25jan2018> Getvw_GetPHC_CensusCombineData_25jan2018s();
+IQueryable<vw_GetPHC_CensusCombineData_25jan2018> Getvw_GetPHC_CensusCombineData_25jan2018s(Expression<Func<vw_GetPHC_CensusCombineData_25jan2018, bool>> where);
+vw_GetPHC_CensusCombineData_25jan2018 Getvw_GetPHC_CensusCombineData_25jan2018ById(int id);
+void Insertvw_GetPHC_CensusCombineData_25jan2018(vw_GetPHC_CensusCombineData_25jan2018 objvw_GetPHC_CensusCombineData_25jan2018);
+void InsertBulkvw_GetPHC_CensusCombineData_25jan2018(IEnumerable<vw_GetPHC_CensusCombineData_25jan2018> objvw_GetPHC_CensusCombineData_25jan2018);
+void Updatevw_GetPHC_CensusCombineData_25jan2018(vw_GetPHC_CensusCombineData_25jan2018 objvw_GetPHC_CensusCombineData_25jan2018);
+void Deletevw_GetPHC_CensusCombineData_25jan2018(vw_GetPHC_CensusCombineData_25jan2018 objvw_GetPHC_CensusCombineData_25jan2018);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

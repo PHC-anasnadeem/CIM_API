@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface ItblMobileFieldOfficersSealRepotsReceiving_HistoryService : IDisposable
+{
+ IEnumerable<tblMobileFieldOfficersSealRepotsReceiving_History> GettblMobileFieldOfficersSealRepotsReceiving_Historys();
+IQueryable<tblMobileFieldOfficersSealRepotsReceiving_History> GettblMobileFieldOfficersSealRepotsReceiving_Historys(Expression<Func<tblMobileFieldOfficersSealRepotsReceiving_History, bool>> where);
+tblMobileFieldOfficersSealRepotsReceiving_History GettblMobileFieldOfficersSealRepotsReceiving_HistoryById(int id);
+void InserttblMobileFieldOfficersSealRepotsReceiving_History(tblMobileFieldOfficersSealRepotsReceiving_History objtblMobileFieldOfficersSealRepotsReceiving_History);
+void InsertBulktblMobileFieldOfficersSealRepotsReceiving_History(IEnumerable<tblMobileFieldOfficersSealRepotsReceiving_History> objtblMobileFieldOfficersSealRepotsReceiving_History);
+void UpdatetblMobileFieldOfficersSealRepotsReceiving_History(tblMobileFieldOfficersSealRepotsReceiving_History objtblMobileFieldOfficersSealRepotsReceiving_History);
+void DeletetblMobileFieldOfficersSealRepotsReceiving_History(tblMobileFieldOfficersSealRepotsReceiving_History objtblMobileFieldOfficersSealRepotsReceiving_History);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

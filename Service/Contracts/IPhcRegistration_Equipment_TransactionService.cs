@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface IPhcRegistration_Equipment_TransactionService : IDisposable
+{
+ IEnumerable<PhcRegistration_Equipment_Transaction> GetPhcRegistration_Equipment_Transactions();
+IQueryable<PhcRegistration_Equipment_Transaction> GetPhcRegistration_Equipment_Transactions(Expression<Func<PhcRegistration_Equipment_Transaction, bool>> where);
+PhcRegistration_Equipment_Transaction GetPhcRegistration_Equipment_TransactionById(int id);
+void InsertPhcRegistration_Equipment_Transaction(PhcRegistration_Equipment_Transaction objPhcRegistration_Equipment_Transaction);
+void InsertBulkPhcRegistration_Equipment_Transaction(IEnumerable<PhcRegistration_Equipment_Transaction> objPhcRegistration_Equipment_Transaction);
+void UpdatePhcRegistration_Equipment_Transaction(PhcRegistration_Equipment_Transaction objPhcRegistration_Equipment_Transaction);
+void DeletePhcRegistration_Equipment_Transaction(PhcRegistration_Equipment_Transaction objPhcRegistration_Equipment_Transaction);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}

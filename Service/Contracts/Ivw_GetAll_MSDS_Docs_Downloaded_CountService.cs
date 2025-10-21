@@ -1,0 +1,23 @@
+using System;
+using System.Collections.Generic;
+using DataAccess.BLL;
+using System.Collections;
+using Microsoft.Data.SqlClient;
+using System.Data;
+using System.Linq.Expressions;
+using System.Linq;
+namespace Service.Contracts
+{
+public interface Ivw_GetAll_MSDS_Docs_Downloaded_CountService : IDisposable
+{
+ IEnumerable<vw_GetAll_MSDS_Docs_Downloaded_Count> Getvw_GetAll_MSDS_Docs_Downloaded_Counts();
+IQueryable<vw_GetAll_MSDS_Docs_Downloaded_Count> Getvw_GetAll_MSDS_Docs_Downloaded_Counts(Expression<Func<vw_GetAll_MSDS_Docs_Downloaded_Count, bool>> where);
+vw_GetAll_MSDS_Docs_Downloaded_Count Getvw_GetAll_MSDS_Docs_Downloaded_CountById(int id);
+void Insertvw_GetAll_MSDS_Docs_Downloaded_Count(vw_GetAll_MSDS_Docs_Downloaded_Count objvw_GetAll_MSDS_Docs_Downloaded_Count);
+void InsertBulkvw_GetAll_MSDS_Docs_Downloaded_Count(IEnumerable<vw_GetAll_MSDS_Docs_Downloaded_Count> objvw_GetAll_MSDS_Docs_Downloaded_Count);
+void Updatevw_GetAll_MSDS_Docs_Downloaded_Count(vw_GetAll_MSDS_Docs_Downloaded_Count objvw_GetAll_MSDS_Docs_Downloaded_Count);
+void Deletevw_GetAll_MSDS_Docs_Downloaded_Count(vw_GetAll_MSDS_Docs_Downloaded_Count objvw_GetAll_MSDS_Docs_Downloaded_Count);
+DataSet ExcuteSp(string query, List<SqlParameter> Parameters, int dataTableCount = 1);
+dynamic ExecuteScalar(string query, SqlParameter[] Parameters);
+}
+}
